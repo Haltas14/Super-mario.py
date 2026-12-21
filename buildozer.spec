@@ -14,6 +14,8 @@ android.ndk = 25b
 android.build_tools_version = 34.0.0
 android.archs = arm64-v8a
 android.accept_sdk_license = True
+android.sdk_path = /usr/local/lib/android/sdk
+android.ndk_path = /usr/local/lib/android/sdk/ndk/27.3.13750724
 android.allow_backup = True
 
 [buildozer]
