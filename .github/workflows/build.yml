@@ -25,7 +25,9 @@ jobs:
 
       - name: Build APK
         run: |
-          buildozer -v android debug
+          buildozer android debug || true
+          find .buildozer -name "python" -path "*/hostpython3/*" -exec {} -m pip install cython==0.29.36 \;
+          buildozer android debug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
