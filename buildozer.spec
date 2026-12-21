@@ -5,7 +5,7 @@ package.domain = org.pybro
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 0.1
-requirements = python3==3.11.5,hostpython3==3.11.5,pygame==2.5.2
+requirements = python3==3.11.5,hostpython3==3.11.5,pyjnius,pygame==2.5.2
 orientation = landscape
 fullscreen = 1
 android.api = 34
